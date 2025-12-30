@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    margin: 10px;
+    background-color: #7fafa6;;
+}
+
+h1 {
+    color: rgb(7, 100, 96);
+    text-align: center;
+}
+
+h2 {
+    color: rgb(7, 100, 96);
+    text-align: center;
+}
+
+h3 {
+    color: rgb(7, 100, 96);
+}
+
+h4 {
+    color: rgb(7,100,96);
+}
+
+p {
+    font-size: 16px;
+}
+
+a {
+    color: rgb(7,100,96);
+    background-color: rgb(1, 20, 17);
+}
+
+table a {
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+
+
